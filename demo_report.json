@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-06-11T15:42:51.507881+00:00",
+  "target": "127.0.0.1",
+  "open_ports": [],
+  "response_headers": {},
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 20,
+    "low": 1
+  },
+  "findings": [
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: altair",
+      "details": "Installed 5.5.0, latest 6.2.1"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: anyio",
+      "details": "Installed 4.12.1, latest 4.13.0"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: attrs",
+      "details": "Installed 25.4.0, latest 26.1.0"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: beautifulsoup4",
+      "details": "Installed 4.12.2, latest 4.15.0"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: cachetools",
+      "details": "Installed 5.5.2, latest 7.1.4"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: certifi",
+      "details": "Installed 2026.1.4, latest 2026.5.20"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: chardet",
+      "details": "Installed 5.2.0, latest 7.4.3"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: charset-normalizer",
+      "details": "Installed 3.4.4, latest 3.4.7"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: click",
+      "details": "Installed 8.3.1, latest 8.4.1"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: contourpy",
+      "details": "Installed 1.3.2, latest 1.3.3"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: cryptography",
+      "details": "Installed 46.0.5, latest 48.0.1"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: fastapi",
+      "details": "Installed 0.103.0, latest 0.136.3"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: Flask",
+      "details": "Installed 3.0.3, latest 3.1.3"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: fonttools",
+      "details": "Installed 4.61.1, latest 4.63.0"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: GitPython",
+      "details": "Installed 3.1.46, latest 3.1.50"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: google-auth",
+      "details": "Installed 2.48.0, latest 2.53.0"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: google-auth-oauthlib",
+      "details": "Installed 1.2.4, latest 1.4.0"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: greenlet",
+      "details": "Installed 3.3.2, latest 3.5.1"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: grpcio",
+      "details": "Installed 1.78.1, latest 1.81.1"
+    },
+    {
+      "category": "packages",
+      "severity": "medium",
+      "title": "Outdated package: gunicorn",
+      "details": "Installed 23.0.0, latest 26.0.0"
+    },
+    {
+      "category": "packages",
+      "severity": "low",
+      "title": "Additional outdated packages omitted",
+      "details": "59 more packages were not shown."
+    }
+  ]
+}
